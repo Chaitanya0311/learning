@@ -1,0 +1,8 @@
+-- Create the user
+CREATE USER 'youruser'@'%' IDENTIFIED BY 'yourpassword';
+
+-- Grant all privileges on all databases and tables
+GRANT ALL PRIVILEGES ON *.* TO 'youruser'@'%' WITH GRANT OPTION;
+
+-- Reload privileges
+FLUSH PRIVILEGES;
